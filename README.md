@@ -1,44 +1,61 @@
-# 🚀 Currículo Digital - Julio Cesar Campos Machado
+# Julio Cesar Campos Machado — Currículo Digital
 
-<img width="1337" height="644" alt="image" src="https://github.com/user-attachments/assets/bac2004d-21ad-43a6-97aa-00fd68761c26" />
+Currículo digital interativo de **Julio Cesar Campos Machado**: fundador da Like Look Solutions, criador da Rádio Tatuapé FM e autor de Juliette Psicose.
 
-Este repositório contém o código-fonte do meu **currículo digital interativo**, desenvolvido para apresentar minha trajetória profissional, habilidades técnicas e projetos realizados ao longo de mais de 20 anos na área de Tecnologia da Informação.
+🌐 **No ar:** https://juliocamposmachado.github.io/curriculo/
 
-## 🌟 Sobre Mim
-Sou **Desenvolvedor Full Stack** com experiência sólida em **Inteligência Artificial, Automação, Bots, Web e Mobile**.  
-Minha missão é criar tecnologia como obras de arte — **códigos que respiram, sistemas que aprendem e interfaces que vivem**.
+## Quem é
 
-- 📌 344+ projetos desenvolvidos  
-- 💻 12+ linguagens dominadas  
-- ⚙️ 30+ frameworks utilizados  
-- 🕐 20 anos de experiência em TI  
+- **Like Look Solutions** — Soluções e Consultoria de TI, desde 1994 (fundador)
+- **Rádio Tatuapé FM** — rádio online 24/7 com streaming próprio, Jukebox com Pix, skill Alexa e IA local (DJ Musinho)
+- **Juliette Psicose** — saga literária de horror e suspense; Biblioteca Pública com 1.790 obras
+- **TAF — Tatuapé Audio Format** — formato de áudio por instruções, co-criado com IA
+- **PL 13.999/2024** — minuta de proposta legislativa (revisada, não protocolada)
+- **Invenções com engenharia publicada** — Capa Piezo Geradora e Bocal Sem Fio
+- **Livros (2026)** — *O Deus Não Crucificado* e *Enciclopédia da Loucura e do Desejo Humano*
+- **A Lôca Club** — Gerente Comercial (2018–2025)
+- **400 repositórios** no GitHub (inventário de 2026; forks não contam como autoria)
 
-## 🛠️ Tecnologias Utilizadas
-- **Back-end:** Python, Node.js, FastAPI, Flask  
-- **Front-end:** React, TypeScript, Responsive Design  
-- **IA & Automação:** OpenAI API, RPA, Visão Computacional, Bots (WhatsApp, Discord, Telegram)  
-- **Banco de Dados:** MySQL, PostgreSQL, Supabase, MongoDB  
-- **Mobile:** FlutterFlow, Mobile APIs  
-- **Infra & CMS:** WordPress, REST APIs  
+## Projetos em destaque
 
-## 📂 Estrutura do Projeto
-- `src/` → Código principal do currículo digital  
-- `public/` → Recursos estáticos (imagens, ícones, etc.)  
-- `components/` → Componentes reutilizáveis da interface  
-- `styles/` → Estilos globais e customizados  
+| Projeto | Link |
+|---|---|
+| Rádio Tatuapé FM | https://juliocamposmachado.github.io/radio-tatuape-fm-site/ |
+| Biblioteca Pública | https://juliocamposmachado.github.io/biblioteca-julio-campos-machado/ |
+| Juliette Psicose (Box) | https://juliocamposmachado.github.io/box-juliette-psicose/ |
+| TAF | https://github.com/juliocamposmachado/taf-tatuape-audio-format |
+| Painel OSINT | https://github.com/juliocamposmachado/painel-osint |
+| Capa Piezo Geradora | https://juliocamposmachado.github.io/capa-piezo-redmi-note14/ |
+| Bocal Sem Fio | https://juliocamposmachado.github.io/bocal-sem-fio/ |
+| Like Look Tech | https://juliocamposmachado.github.io/like-look-tech/ |
 
-## 🎨 Funcionalidades
-- Interface responsiva e moderna  
-- Portfólio interativo com projetos destacados  
-- Contato direto via email e WhatsApp  
-- Integração com GitHub para acesso a todos os projetos  
+## Tecnologias deste site
 
-## 📬 Contato
-- Email: **juliocamposmachado@gmail.com**  
-- GitHub: [github.com/juliocamposmachado](https://github.com/juliocamposmachado)  
-- LinkedIn: [linkedin.com/in/juliocamposmachado](https://www.linkedin.com/in/juliocamposmachado)  
-- WhatsApp: **(11) 99294-6628 / (11) 97060-3441**
+- React 18 + TypeScript + Vite
+- Tailwind CSS
+- Octokit (consulta ao vivo à API pública do GitHub)
+- Lucide (ícones)
+
+## Como rodar
+
+```bash
+npm install
+npm run dev        # desenvolvimento
+npm run typecheck  # checagem de tipos
+npm run build      # build de produção (dist/)
+```
+
+## Publicação
+
+GitHub Pages a partir da branch `gh-pages` (build com `base: '/curriculo/'`).
+
+## Contato
+
+- E-mail: juliocamposmachado@gmail.com
+- LinkedIn: https://www.linkedin.com/in/juliocamposmachado
+- GitHub: https://github.com/juliocamposmachado
+- WhatsApp da Rádio Tatuapé FM: +55 11 97060-3441
 
 ---
 
-✨ Sinta-se à vontade para explorar meu portfólio e entrar em contato para colaborações ou oportunidades!
+Site criado por Julio Cesar Campos Machado · Like Look Solutions — Soluções e Consultoria de TI, desde 1994

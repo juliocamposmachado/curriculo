@@ -1,4 +1,4 @@
-import { Mail, Phone, Github, MessageSquare } from 'lucide-react';
+import { Mail, Phone, Github, MessageSquare, Linkedin } from 'lucide-react';
 
 export default function Contact() {
   return (
@@ -45,9 +45,16 @@ export default function Contact() {
                   <Phone className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white mb-2">Telefone</h3>
-                  <p className="text-gray-300">(11) 99294-6628</p>
-                  <p className="text-gray-300">(11) 97060-3441</p>
+                  <h3 className="text-xl font-bold text-white mb-2">WhatsApp da Rádio</h3>
+                  <a
+                    href="https://wa.me/5511970603441"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:text-blue-300 transition-colors"
+                  >
+                    +55 11 97060-3441
+                  </a>
+                  <p className="text-gray-400 text-sm mt-1">Rádio Tatuapé FM</p>
                 </div>
               </div>
             </div>
@@ -71,18 +78,37 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="p-6 rounded-2xl bg-gradient-to-r from-green-600 to-emerald-600">
+            <div className="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-xl border border-gray-700 hover:border-blue-500/50 transition-all duration-300">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-xl bg-gradient-to-r from-blue-600 to-blue-800">
+                  <Linkedin className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-white mb-2">LinkedIn</h3>
+                  <a
+                    href="https://www.linkedin.com/in/juliocamposmachado"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:text-blue-300 transition-colors"
+                  >
+                    linkedin.com/in/juliocamposmachado
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-gradient-to-r from-green-600 to-emerald-600 md:col-span-2">
               <div className="flex items-center gap-4">
                 <MessageSquare className="w-8 h-8 text-white" />
                 <div>
                   <h3 className="text-xl font-bold text-white mb-1">WhatsApp</h3>
                   <a
-                    href="https://wa.me/5511992946628"
+                    href="https://wa.me/5511970603441"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-white hover:text-gray-100 transition-colors font-semibold"
                   >
-                    Fale Comigo Agora →
+                    Fale com a Rádio Tatuapé FM →
                   </a>
                 </div>
               </div>

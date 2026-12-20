@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Octokit } from 'octokit';
-import { RestEndpointMethodTypes } from '@octokit/types';
-import { Github, Loader } from 'lucide-react'; // Changed 'GitHub' back to 'Github'
+import { Github, Loader } from 'lucide-react';
 import ProjectCard from './ProjectCard';
 import ProjectFilters from './ProjectFilters';
 import QuoteModal from './QuoteModal';
@@ -16,6 +15,57 @@ interface Repository {
   stargazers_count: number;
   language: string;
 }
+
+const FEATURED_PROJECTS = [
+  {
+    name: 'Rádio Tatuapé FM',
+    description: 'Rádio online 24/7 criada por Julio Cesar Campos Machado: streaming próprio, Jukebox com Pix, clipes sincronizados, skill Alexa e IA local (DJ Musinho).',
+    url: 'https://juliocamposmachado.github.io/radio-tatuape-fm-site/',
+    tech: 'React · Icecast · IA local',
+  },
+  {
+    name: 'Biblioteca Pública Julio Campos Machado',
+    description: 'Biblioteca digital pública com 1.790 obras, textos integrais e captação de leitores.',
+    url: 'https://juliocamposmachado.github.io/biblioteca-julio-campos-machado/',
+    tech: 'HTML · GitHub Pages',
+  },
+  {
+    name: 'Juliette Psicose',
+    description: 'Saga literária de horror e suspense em primeira pessoa, com box digital na ordem de escrita e série animada.',
+    url: 'https://juliocamposmachado.github.io/box-juliette-psicose/',
+    tech: 'Literatura · Vídeo',
+  },
+  {
+    name: 'TAF — Tatuapé Audio Format',
+    description: 'Formato de áudio por instruções: a partitura em vez da onda, muito menor que o MP3. Co-criado com IA.',
+    url: 'https://github.com/juliocamposmachado/taf-tatuape-audio-format',
+    tech: 'Python · Áudio',
+  },
+  {
+    name: 'Painel OSINT',
+    description: 'Painel de inteligência de fontes públicas da Like Look Solutions, com dados reais e pagamentos via Mercado Pago.',
+    url: 'https://github.com/juliocamposmachado/painel-osint',
+    tech: 'OSINT · APIs públicas',
+  },
+  {
+    name: 'Capa Piezo Geradora',
+    description: 'Capa de celular que colhe energia de vibração e som com fatias piezoelétricas PVDF — engenharia publicada com prova datada.',
+    url: 'https://juliocamposmachado.github.io/capa-piezo-redmi-note14/',
+    tech: 'Energy harvesting · Hardware',
+  },
+  {
+    name: 'Bocal Sem Fio',
+    description: 'Iluminação e energia por ressonância magnética (6,78 MHz): um transmissor por cômodo alimentando bocais E27 receptores.',
+    url: 'https://juliocamposmachado.github.io/bocal-sem-fio/',
+    tech: 'Ressonância magnética · Hardware',
+  },
+  {
+    name: 'Like Look Tech',
+    description: 'Loja de informática com Pix (Mercado Pago) e curadoria de ofertas com margem verificada.',
+    url: 'https://juliocamposmachado.github.io/like-look-tech/',
+    tech: 'E-commerce · Pix',
+  },
+];
 
 const TECH_KEYWORDS = [
   'react', 'vue', 'angular', 'typescript', 'javascript',
@@ -49,8 +99,8 @@ export default function Projects() {
         });
 
         const repos = response.data
-          .filter(repo => !repo.fork)
-          .map(repo => ({
+          .filter((repo: { fork: boolean }) => !repo.fork)
+          .map((repo: { id: number; name: string; description: string | null; html_url: string; homepage: string | null; topics?: string[]; stargazers_count: number; language: string | null }) => ({
             id: repo.id,
             name: repo.name,
             description: repo.description || 'Sem descrição disponível',
@@ -145,9 +195,32 @@ export default function Projects() {
             </span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            {repositories.length}+ projetos desenvolvidos com as melhores tecnologias
+            Projetos autorais em produção — 400 repositórios no GitHub ao todo
           </p>
         </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+          {FEATURED_PROJECTS.map((project) => (
+            <a
+              key={project.name}
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-6 rounded-2xl bg-gray-800/50 backdrop-blur-xl border border-gray-700 hover:border-blue-500/50 transition-all duration-300 hover:transform hover:scale-105 block"
+            >
+              <h3 className="text-lg font-bold text-white mb-2">{project.name}</h3>
+              <p className="text-gray-400 text-sm mb-4">{project.description}</p>
+              <span className="text-xs font-semibold text-blue-400">{project.tech}</span>
+            </a>
+          ))}
+        </div>
+
+        <h3 className="text-3xl font-bold text-white text-center mb-8">
+          Mais repositórios no GitHub
+        </h3>
+        <p className="text-gray-400 text-center max-w-2xl mx-auto mb-10">
+          Consulta ao vivo à API pública do GitHub — repositórios autorais recentes (forks não entram).
+        </p>
 
         <ProjectFilters
           searchTerm={searchTerm}

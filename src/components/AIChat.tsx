@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { GoogleGenerativeAI } from '@google/generative-ai';
-import { Mic, MicOff, Send, X, Volume2, VolumeX, DollarSign, Brain, Clock, ChevronDown, ChevronUp, Activity, Cpu } from 'lucide-react';
+import { Mic, MicOff, Send, X, Volume2, VolumeX, DollarSign, Brain, Activity, Cpu } from 'lucide-react';
 
 interface AIChatProps {
   repository?: {
@@ -22,7 +22,6 @@ const AIChat: React.FC<AIChatProps> = ({ repository, onClose, mode = 'product', 
   const [isRecording, setIsRecording] = useState(mode === 'neural');
   const [isLoading, setIsLoading] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
-  const [isNameExpanded, setIsNameExpanded] = useState(false);
   const chatContainerRef = useRef<HTMLDivElement>(null);
   const speechSynthesisRef = useRef<SpeechSynthesisUtterance | null>(null);
   const recognitionRef = useRef<SpeechRecognition | null>(null);
@@ -248,7 +247,7 @@ const AIChat: React.FC<AIChatProps> = ({ repository, onClose, mode = 'product', 
         history: [
           {
             role: "user",
-            parts: [getPromptByMode()],
+            parts: [{ text: getPromptByMode() }],
           },
         ],
       });

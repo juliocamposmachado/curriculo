@@ -9,7 +9,6 @@ interface QuoteModalProps {
 
 export default function QuoteModal({
   projectName,
-  projectUrl,
   isOpen,
   onClose,
 }: QuoteModalProps) {
@@ -76,7 +75,7 @@ export default function QuoteModal({
             Email
           </a>
           <a
-            href="https://wa.me/5511992946628"
+            href="https://wa.me/5511970603441"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition-colors"

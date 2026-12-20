@@ -120,7 +120,7 @@ export default function Skills() {
             </span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Domínio comprovado em múltiplas tecnologias e frameworks modernos
+            Tecnologias de trabalho diário — barras em autoavaliação de experiência prática
           </p>
         </div>
 

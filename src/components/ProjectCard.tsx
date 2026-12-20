@@ -13,7 +13,6 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({
-  id,
   name,
   description,
   htmlUrl,

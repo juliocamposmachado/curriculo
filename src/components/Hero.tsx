@@ -122,30 +122,30 @@ export default function Hero() {
 
           <h1 className="text-6xl md:text-8xl font-bold text-white mb-6">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-600 animate-gradient">
-              Julio Campos Machado
+              Julio Cesar Campos Machado
             </span>
           </h1>
 
           <p className="text-xl md:text-2xl text-blue-200 max-w-3xl mx-auto font-light leading-relaxed">
-            Criando tecnologia como obras de arte — códigos que respiram, sistemas que aprendem e interfaces que vivem.
+            Fundador da Like Look Solutions (desde 1994), criador da Rádio Tatuapé FM e autor de Juliette Psicose — tecnologia, áudio e inteligência artificial em produção.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 mt-12">
             <div className="px-6 py-3 rounded-lg bg-white/5 backdrop-blur-xl border border-white/10">
-              <div className="text-3xl font-bold text-blue-400">344+</div>
-              <div className="text-sm text-blue-200">Projetos</div>
+              <div className="text-3xl font-bold text-blue-400">400</div>
+              <div className="text-sm text-blue-200">Repositórios no GitHub</div>
             </div>
             <div className="px-6 py-3 rounded-lg bg-white/5 backdrop-blur-xl border border-white/10">
-              <div className="text-3xl font-bold text-blue-400">12+</div>
-              <div className="text-sm text-blue-200">Linguagens</div>
+              <div className="text-3xl font-bold text-blue-400">1.790</div>
+              <div className="text-sm text-blue-200">Obras na Biblioteca Pública</div>
             </div>
             <div className="px-6 py-3 rounded-lg bg-white/5 backdrop-blur-xl border border-white/10">
-              <div className="text-3xl font-bold text-blue-400">30+</div>
-              <div className="text-sm text-blue-200">Frameworks</div>
+              <div className="text-3xl font-bold text-blue-400">1994</div>
+              <div className="text-sm text-blue-200">Like Look Solutions</div>
             </div>
             <div className="px-6 py-3 rounded-lg bg-white/5 backdrop-blur-xl border border-white/10">
-              <div className="text-3xl font-bold text-blue-400">20</div>
-              <div className="text-sm text-blue-200">Anos TI</div>
+              <div className="text-3xl font-bold text-blue-400">24/7</div>
+              <div className="text-sm text-blue-200">Rádio Tatuapé FM no ar</div>
             </div>
           </div>
 

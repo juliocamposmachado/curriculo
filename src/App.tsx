@@ -63,10 +63,21 @@ function App() {
       <footer className="py-8 px-4 bg-gray-900 border-t border-gray-800">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-gray-400">
-            © 2025 Julio Cesar Campos Machado. Desenvolvedor Full Stack • IA • Automação
+            Site criado por Julio Cesar Campos Machado
           </p>
           <p className="text-gray-500 text-sm mt-2">
-            São Paulo, Brasil
+            Like Look Solutions — Soluções e Consultoria de TI, desde 1994
+          </p>
+          <p className="text-gray-500 text-sm mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <a href="mailto:juliocamposmachado@gmail.com" className="text-blue-400 hover:text-blue-300">
+              juliocamposmachado@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/juliocamposmachado" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300">
+              LinkedIn
+            </a>
+            <a href="https://wa.me/5511970603441" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300">
+              WhatsApp da Rádio Tatuapé FM: +55 11 97060-3441
+            </a>
           </p>
         </div>
       </footer>
